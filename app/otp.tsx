@@ -1,6 +1,6 @@
 import { View, Text, TextInput, Button, Alert } from "react-native";
 import { useState } from "react";
-import { auth } from "../firebaseConfig";
+import { auth } from "./firebaseConfig";
 import {
   PhoneAuthProvider,
   signInWithCredential

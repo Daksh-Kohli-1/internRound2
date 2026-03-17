@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { View, ActivityIndicator } from "react-native";
 import { router } from "expo-router";
-import { auth } from "../firebaseConfig";
+import { auth } from "./firebaseConfig";
 import { onAuthStateChanged } from "firebase/auth";
 
 export default function Index() {

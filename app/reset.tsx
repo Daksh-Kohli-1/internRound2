@@ -1,7 +1,7 @@
 import { View, Text, TextInput, Button, Alert } from "react-native";
 import { useState } from "react";
 import { sendPasswordResetEmail } from "firebase/auth";
-import { auth } from "../firebaseConfig";
+import { auth } from "./firebaseConfig";
 
 export default function Reset() {
 

@@ -1,6 +1,6 @@
 import { View, Text, Button } from "react-native";
 import { signOut } from "firebase/auth";
-import { auth } from "../firebaseConfig";
+import { auth } from "./firebaseConfig";
 import { router } from "expo-router";
 
 export default function Home() {
