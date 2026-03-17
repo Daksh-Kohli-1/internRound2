@@ -6,79 +6,84 @@ import { router } from "expo-router";
 
 export default function Login() {
 
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
+    const [email, setEmail] = useState("");
+    const [password, setPassword] = useState("");
 
-  const handleLogin = async () => {
+    const handleLogin = async () => {
 
-    try {
+        try {
 
-      await signInWithEmailAndPassword(
-        auth,
-        email,
-        password
-      );
+            await signInWithEmailAndPassword(
+                auth,
+                email,
+                password
+            );
 
-      router.replace("/home");
+            router.replace("/home");
 
-    } catch (e: any) {
-      Alert.alert(e.message);
-    }
+        } catch (e: any) {
+            Alert.alert(e.message);
+        }
 
-  };
+    };
 
-  return (
+    return (
 
-    <View style={{
-      flex:1,
-      justifyContent:"center",
-      padding:20
-    }}>
+        <View style={{
+            flex: 1,
+            justifyContent: "center",
+            padding: 20
+        }}>
 
-      <Text style={{
-        fontSize:30,
-        marginBottom:20,
-        textAlign:"center"
-      }}>
-        Login
-      </Text>
+            <Text style={{
+                fontSize: 30,
+                marginBottom: 20,
+                textAlign: "center"
+            }}>
+                Login
+            </Text>
 
-      <TextInput
-        placeholder="Email"
-        value={email}
-        onChangeText={setEmail}
-        style={{
-          borderWidth:1,
-          marginBottom:10,
-          padding:10,
-          borderRadius:5
-        }}
-      />
+            <TextInput
+                placeholder="Email"
+                value={email}
+                onChangeText={setEmail}
+                style={{
+                    borderWidth: 1,
+                    marginBottom: 10,
+                    padding: 10,
+                    borderRadius: 5
+                }}
+            />
 
-      <TextInput
-        placeholder="Password"
-        value={password}
-        onChangeText={setPassword}
-        secureTextEntry
-        style={{
-          borderWidth:1,
-          marginBottom:10,
-          padding:10,
-          borderRadius:5
-        }}
-      />
+            <TextInput
+                placeholder="Password"
+                value={password}
+                onChangeText={setPassword}
+                secureTextEntry
+                style={{
+                    borderWidth: 1,
+                    marginBottom: 10,
+                    padding: 10,
+                    borderRadius: 5
+                }}
+            />
 
-      <Button
-        title="Login"
-        onPress={handleLogin}
-      />
+            <Button
+                title="Login"
+                onPress={handleLogin}
+            />
 
-      <Button
-        title="Signup"
-        onPress={() => router.push("/signup")}
-      />
+            <Button
+                title="Signup"
+                onPress={() => router.push("/signup")}
+            />
 
-    </View>
+            <Button
+                title="Forgot password"
+                onPress={() => router.push("/reset")}
+            />
 
-  );
+        </View>
+
+    );
 }
